@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz-app</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+  <body>
+
+             <!-- ------START SCREEN----- -->
+
+
+    <div id="start-screen" style="display: none;">
+      <div class="start-card">
+        <h1 class="start-screen-heading">General Knowledge Quiz</h1>
+        <img
+          src="Assets/start-screen-img.png"
+          alt="image"
+          class="start-screen-img"
+        />
+        <ul class="start-screen-info">
+          <li>📝 10 Questions</li>
+          <li>⏳ 5 Minutes</li>
+          <li>🏆 100 Points</li>
+        </ul>
+        <p class="start-screen-pahra">Ready to test your General Knowledge?</p>
+        <button class="start-screen-btn">START</button>
+      </div>
+    </div>
+
+
+             <!-- -------QUESTION SCREEN----- -->
+
+
+    <div id="question-screen">
+      <div class="timer"></div>
+      <div class="question-screen-card">
+      <div class="question"></div>
+      <ul class="options">
+      </ul>
+      </div>
+    </div>
+
+    <div class="result-screen">
+      <div class="result"></div>
+      <div class="recomendation"></div>
+    </div>
+
+    <div class="preview-screen">
+      <!-- <button></button> -->
+    </div>
+   <script src="JS/script.js"></script>
+  </body>
+</html>
