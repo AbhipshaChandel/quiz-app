@@ -7,11 +7,9 @@
     <link rel="stylesheet" href="CSS/style.css" />
   </head>
   <body>
+    <!-- ------START SCREEN----- -->
 
-             <!-- ------START SCREEN----- -->
-
-
-    <div id="start-screen" style="display: none;">
+    <div id="start-screen">
       <div class="start-card">
         <h1 class="start-screen-heading">General Knowledge Quiz</h1>
         <img
@@ -29,27 +27,50 @@
       </div>
     </div>
 
-
-             <!-- -------QUESTION SCREEN----- -->
-
+    <!-- -------QUESTION SCREEN----- -->
 
     <div id="question-screen">
       <div class="timer"></div>
       <div class="question-screen-card">
-      <div class="question"></div>
-      <ul class="options">
-      </ul>
+        <div class="question"></div>
+        <ul class="options"></ul>
       </div>
     </div>
 
-    <div class="result-screen">
-      <div class="result"></div>
-      <div class="recomendation"></div>
+    <!-- -------RESULT SCREEN---------- -->
+
+    <div id="result-screen">
+      <img
+        class="result-screen-img"
+        src="Assets/result-screen-img.png"
+        alt=""
+      />
+      <h1 class="result-screen-1">Your Quiz has been submitted!</h1>
+      <h1 class="result-screen-2">Score Card</h1>
+      <div class="result-screen-box">
+        <div class="answer">
+          <div class="answer-1 correct-answer"></div>
+          <div class="answer-2">Correct Answer</div>
+        </div>
+        <div class="answer">
+          <div class="answer-1 total-question"></div>
+          <div class="answer-2">Total Questions</div>
+        </div>
+        <div class="answer">
+          <div class="answer-1 wrong-answer"></div>
+
+          <div class="answer-2">Wrong Answer</div>
+        </div>
+      </div>
+      <button class="result-screen-btn">Preview</button>
     </div>
 
-    <div class="preview-screen">
-      <!-- <button></button> -->
+    <!-- ---------PREVIEW SCREEN--------- -->
+
+    <div id="preview-screen">
+      <ul class="preview-screen-ul"></ul>
+      <button class="preview-screen-btn">RESTART</button>
     </div>
-   <script src="JS/script.js"></script>
+    <script src="JS/script.js"></script>
   </body>
 </html>
