@@ -16,31 +16,75 @@ start_screen_btn.addEventListener("click", () => {
 // --------------QUESTION SCREEN--------------//
 
 let questions = [
-  { question: "what is 2+2?", options: ["1", "2", "5", "4"], answer: "4" },
   {
-    question: "what is capital of india?",
-    options: ["Mumbai", "Delhi", "Kolkata", "Goa"],
-    answer: "Delhi",
+    question: "Which planet is known as the Red Planet?",
+    options: ["Venus", "Mars", "Jupiter", "Mercury"],
+    answer: "Mars",
   },
   {
-    question: "India is in which continent?",
-    options: ["Africa", "Europe", "Asia", "Antartica"],
-    answer: "Asia",
+    question: "what is standard chemical formula for water?",
+    options: ["CO2", "H2O", "O2", "NaCl"],
+    answer: "H2O",
   },
   {
-    question: "who invented Zero?",
+    question: "Who painted the Mona Lisa?",
     options: [
-      "Subhash Chandra Bose",
-      "Pt.Jawahar Lal Nehru",
-      "Rabindra Nath Tagore",
-      "Arya Bhatt",
+      "Vincent van Gogh",
+      "Pablo Picasso",
+      "Leonardo da Vinci",
+      "Claude Monet",
     ],
-    answer: "Arya Bhatt",
+    answer: "Leonardo da Vinci",
   },
   {
     question: "Last state to be formed in india?",
     options: ["Telangana", "Odisha", "Jammu and Kashmir", "Ladakh"],
     answer: "Telangana",
+  },
+  {
+    question: "which country gifted Statue of Libert to the United States?",
+    options: ["United Kingdom", "Canada", "France", "Germany"],
+    answer: "France",
+  },
+  {
+    question: "Which is the largest Ocean on Earth?",
+    options: [
+      "Atlantic Ocean",
+      "Indian Ocean",
+      "Arctic Ocean",
+      "Pacific Ocean",
+    ],
+    answer: "Pacific Ocean",
+  },
+  {
+    question: "Which is the hardest natural substance on Earth?",
+    options: ["Gold", "Iron", "Quartz", "Diamond"],
+    answer: "Diamond",
+  },
+  {
+    question: "In which year did World War II end?",
+    options: ["1918", "1945", "1950", "1939"],
+    answer: "1945",
+  },
+  {
+    question: "What does the acronym 'CPU' stand for in computing?",
+    options: [
+      "Central Processing Unit",
+      "Computer Personal Unit",
+      "Central Performance Unit",
+      "Control Processing Unit",
+    ],
+    answer: "Central Processing Unit",
+  },
+  {
+    question: "Which is longest river in the world?",
+    options: [
+      "Amazon River",
+      "Nile River",
+      "Yangtze River",
+      "Mississippi River",
+    ],
+    answer: "Nile River",
   },
 ];
 
